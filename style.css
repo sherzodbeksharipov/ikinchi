@@ -1,0 +1,39 @@
+body {
+  background-image: url(https://media.istockphoto.com/id/517188688/photo/mountain-landscape.jpg?s=1024x1024&w=0&k=20&c=z8_rWaI8x4zApNEEG9DnWlGXyDIXe-OmsAyQ5fGPVV8=);
+  background-position: center; 
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  color: yellow;
+}
+
+header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+ul {
+ display: flex;
+  justify-content: space-around;
+   align-items: center;
+   width: 20%; 
+}
+a {
+  text-decoration: none;
+  color: yellow;
+}
+
+li {
+  list-style: none;
+}
+
+h2 {
+  text-align: center;
+  margin-top: 450px;
+}
+
+p {
+  text-align: center;
+}
+
